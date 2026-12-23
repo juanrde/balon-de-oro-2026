@@ -1,8 +1,10 @@
 # ⚽ Predicción del Balón de Oro 2026 con datos
 
-Modelo propio para estimar quién ganará el Balón de Oro 2026 (gala del 26 de octubre de 2026, Londres), a partir de las estadísticas de los 30 nominados durante el periodo evaluado (3 de agosto de 2025 – 19 de julio de 2026).
+Índice ponderado propio para estimar quién ganará el Balón de Oro 2026 (gala del 26 de octubre de 2026, Londres), a partir de las estadísticas de los 30 nominados durante el periodo evaluado (3 de agosto de 2025 – 19 de julio de 2026).
 
-![Ranking del modelo](img/ranking_balon_oro_2026.png)
+![Ranking del modelo](ranking_balon_oro_2026.png)
+
+> **Desenlace (26 de octubre de 2026):** ganó Harry Kane, el primero del índice. Es un solo acierto y no demuestra por sí mismo que el método funcione.
 
 ## Resultado
 
@@ -32,7 +34,7 @@ Los datos no encontrados cuentan como 0 y están señalados en el CSV. La conduc
 
 ¿Cambia el ganador si cambian los pesos? El script en R recalcula el ranking con 7 combinaciones distintas (títulos / individual / Mundial). Kane es 1.º en las 7; Yamal oscila entre el 9.º y el 5.º puesto y sube cuando el Mundial pesa más.
 
-![Bump chart de sensibilidad](img/bump_chart_balon_oro_2026.png)
+![Bump chart de sensibilidad](bump_chart_balon_oro_2026.png)
 
 ## Archivos
 
