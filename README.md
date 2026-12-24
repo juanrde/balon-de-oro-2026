@@ -6,6 +6,22 @@
 
 > **Desenlace (26 de octubre de 2026):** ganó Harry Kane, el primero del índice. Es un solo acierto y no demuestra por sí mismo que el método funcione.
 
+<details>
+<summary><b>🇬🇧 English summary</b></summary>
+
+<br>
+
+A weighted 0–100 index of the 30 nominees for the 2026 Ballon d'Or, built in R from their statistics between 3 August 2025 and 19 July 2026, and published before the gala.
+
+- **Outcome:** Harry Kane, first in the index with 65.9 points, won the award. That is one correct pick and does not prove the method works.
+- **Weights:** trophies 40%, individual performance 35%, 2026 World Cup 25%. Each block is scaled from 0 to 100 against the best nominee.
+- **Sensitivity check:** the script recalculates the ranking with 7 different weightings. Kane comes first in all 7.
+- **Limits:** the index does not capture off-the-ball work or build-up play, some figures vary by source, and the award is decided by a vote of journalists.
+
+To reproduce it, install `tidyverse` and `ragg` in R and run `Rscript bump_chart_balon_oro_2026.R`. The rest of this page is in Spanish.
+
+</details>
+
 ## Resultado
 
 | # | Jugador | Índice (0-100) |
